@@ -1,0 +1,43 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- New WhatsApp 2024 Light Theme -->
+    <style name="Theme.Sanchar" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/whatsapp_primary</item>
+        <item name="colorPrimaryVariant">@color/whatsapp_primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/whatsapp_accent</item>
+        <item name="colorSecondaryVariant">@color/whatsapp_teal</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:colorBackground">@color/background_light</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <!-- White status bar for modern look -->
+        <item name="android:statusBarColor">@color/status_bar</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">true</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o">true</item>
+        <item name="android:windowBackground">@color/background_light</item>
+        <!-- Material 3 components -->
+        <item name="floatingActionButtonStyle">@style/Widget.Sanchar.FloatingActionButton</item>
+        <item name="bottomNavigationStyle">@style/Widget.Sanchar.BottomNavigationView</item>
+    </style>
+    
+    <style name="Widget.Sanchar.FloatingActionButton" parent="Widget.Material3.FloatingActionButton.Primary">
+        <item name="tint">@color/white</item>
+        <item name="backgroundTint">@color/whatsapp_accent</item>
+        <item name="elevation">6dp</item>
+        <item name="cornerRadius">16dp</item>
+    </style>
+    
+    <style name="Widget.Sanchar.BottomNavigationView" parent="Widget.Material3.BottomNavigationView">
+        <item name="itemIconTint">@color/bottom_nav_color</item>
+        <item name="itemTextColor">@color/bottom_nav_color</item>
+        <item name="itemRippleColor">@color/ripple_color</item>
+        <item name="labelVisibilityMode">labeled</item>
+    </style>
+    
+    <style name="CircleImageView">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>

@@ -1,0 +1,130 @@
+<resources>
+    <string name="app_name">Sanchar</string>
+    
+    <!-- New Bottom Navigation Tabs -->
+    <string name="tab_chats">Chats</string>
+    <string name="tab_updates">Updates</string>
+    <string name="tab_communities">Communities</string>
+    <string name="tab_calls">Calls</string>
+    
+    <!-- Legacy (keeping for backward compatibility) -->
+    <string name="tab_status">STATUS</string>
+    
+    <string name="menu_new_group">New group</string>
+    <string name="menu_new_broadcast">New broadcast</string>
+    <string name="menu_linked_devices">Linked devices</string>
+    <string name="menu_starred_messages">Starred messages</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_search">Search</string>
+    <string name="menu_camera">Camera</string>
+    
+    <string name="hint_type_message">Type a message</string>
+    <string name="hint_search">Search…</string>
+    <string name="desc_attach">Attach</string>
+    <string name="desc_camera">Camera</string>
+    <string name="desc_send">Send</string>
+    <string name="desc_voice_record">Voice record</string>
+    <string name="desc_emoji">Emoji</string>
+    <string name="desc_new_chat">New chat</string>
+    <string name="desc_search">Search</string>
+    <string name="desc_menu">Menu</string>
+    <string name="desc_communities">Communities</string>
+    <string name="online">online</string>
+    <string name="typing">typing…</string>
+    <string name="recording">recording…</string>
+    
+    <!-- Communities -->
+    <string name="communities_title">Stay connected with a community</string>
+    <string name="communities_desc">Communities bring members together in topic-based groups, and make it easy to get admin announcements. Any community you\'re added to will appear here.</string>
+    
+    <!-- Chat Filters -->
+    <string name="filter_all">All</string>
+    <string name="filter_unread">Unread</string>
+    <string name="filter_personal">Personal</string>
+    <string name="filter_business">Business</string>
+    <string name="archived_chats">Archived</string>
+    
+    <string name="my_status">My status</string>
+    <string name="tap_to_add_status">Tap to add status update</string>
+    <string name="recent_updates">Recent updates</string>
+    <string name="viewed_updates">Viewed updates</string>
+    <string name="muted_updates">Muted updates</string>
+    
+    <string name="missed_call">Missed call</string>
+    <string name="incoming_call">Incoming call</string>
+    <string name="outgoing_call">Outgoing call</string>
+    <string name="video_call">Video call</string>
+    <string name="voice_call">Voice call</string>
+    
+    <string name="settings_account">Account</string>
+    <string name="settings_privacy">Privacy</string>
+    <string name="settings_chats">Chats</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_storage">Storage and data</string>
+    <string name="settings_app_language">App language</string>
+    <string name="settings_help">Help</string>
+    <string name="settings_invite_friend">Invite a friend</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_profile">Profile</string>
+    
+    <!-- Theme Options -->
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_system">System default</string>
+    
+    <!-- Locked Chats -->
+    <string name="locked_chats">Locked chats</string>
+    <string name="unlock_chats">Unlock to view chats</string>
+    <string name="lock_chat">Lock chat</string>
+    <string name="unlock_chat">Unlock chat</string>
+    <string name="auth_failed">Authentication failed</string>
+    
+    <!-- Archive -->
+    <string name="archived">Archived</string>
+    <string name="archive_chat">Archive chat</string>
+    <string name="unarchive_chat">Unarchive chat</string>
+    <string name="archived_count">%d archived</string>
+    
+    <!-- Chat Actions -->
+    <string name="pin_chat">Pin chat</string>
+    <string name="unpin_chat">Unpin chat</string>
+    <string name="mute_chat">Mute notifications</string>
+    <string name="unmute_chat">Unmute notifications</string>
+    <string name="mark_as_read">Mark as read</string>
+    <string name="mark_as_unread">Mark as unread</string>
+    <string name="delete_chat">Delete chat</string>
+    <string name="clear_chat">Clear chat</string>
+    <string name="view_contact">View contact</string>
+    <string name="export_chat">Export chat</string>
+    
+    <string name="profile_name">Name</string>
+    <string name="profile_about">About</string>
+    <string name="profile_phone">Phone</string>
+    
+    <string name="action_reply">Reply</string>
+    <string name="action_forward">Forward</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_star">Star</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_info">Info</string>
+    <string name="action_select">Select</string>
+    <string name="action_cancel">Cancel</string>
+    
+    <string name="no_chats">No chats yet</string>
+    <string name="no_status">No status updates</string>
+    <string name="no_calls">No recent calls</string>
+    
+    <string name="today">Today</string>
+    <string name="yesterday">Yesterday</string>
+    
+    <string name="desc_profile_picture">Profile picture</string>
+    <string name="desc_options_menu">More options</string>
+    <string name="desc_back">Back</string>
+    
+    <string name="attach_document">Document</string>
+    <string name="attach_camera">Camera</string>
+    <string name="attach_gallery">Gallery</string>
+    <string name="attach_audio">Audio</string>
+    <string name="attach_location">Location</string>
+    <string name="attach_contact">Contact</string>
+</resources>

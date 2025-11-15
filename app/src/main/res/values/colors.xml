@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- New WhatsApp 2024 Official Brand Colors -->
+    <color name="whatsapp_primary">#25D366</color><!-- Official WhatsApp Logo Green -->
+    <color name="whatsapp_primary_dark">#1DA851</color>
+    <color name="whatsapp_accent">#25D366</color><!-- Consistent bright green -->
+    <color name="whatsapp_teal">#00A884</color><!-- Updated teal -->
+    <color name="whatsapp_teal_light">#128C7E</color>
+    
+    <!-- Chat Bubbles -->
+    <color name="chat_bubble_sent">#D9FDD3</color><!-- Slightly updated green tint -->
+    <color name="chat_bubble_received">#FFFFFF</color>
+    
+    <!-- Light Mode Backgrounds (More White Space) -->
+    <color name="background_light">#FFFFFF</color>
+    <color name="background_secondary">#F0F2F5</color>
+    <color name="chat_background">#EFEAE2</color><!-- Updated doodle background -->
+    
+    <!-- Light Mode Text -->
+    <color name="text_primary">#111B21</color><!-- Darker for better contrast -->
+    <color name="text_secondary">#667781</color>
+    <color name="text_tertiary">#8696A0</color>
+    
+    <!-- Status and Indicators -->
+    <color name="status_bar">#FFFFFF</color><!-- New: White status bar in light mode -->
+    <color name="online_indicator">#25D366</color>
+    <color name="typing_indicator">#00A884</color>
+    <color name="unread_badge">#25D366</color>
+    <color name="divider">#E9EDEF</color>
+    <color name="ripple_color">#12000000</color>
+    
+    <!-- Deeper Dark Mode (True Black for AMOLED) -->
+    <color name="dark_background">#000000</color><!-- True black instead of grey -->
+    <color name="dark_surface">#0B141A</color><!-- Very dark grey/black -->
+    <color name="dark_surface_elevated">#1F2C34</color><!-- Elevated surfaces -->
+    <color name="dark_chat_background">#0B141A</color>
+    <color name="dark_chat_bubble_sent">#005C4B</color><!-- Dark green for sent -->
+    <color name="dark_chat_bubble_received">#1F2C34</color>
+    <color name="dark_text_primary">#E9EDEF</color><!-- High contrast white -->
+    <color name="dark_text_secondary">#8696A0</color>
+    <color name="dark_text_tertiary">#667781</color>
+    <color name="dark_divider">#202C33</color>
+    <color name="dark_status_bar">#0B141A</color><!-- Dark status bar -->
+    
+    <!-- Base Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>
